@@ -27,7 +27,7 @@ jobs:
           USERNAME: BartoszOsiej
 
       - name: Publish to profile-3d branch
-        uses: crazy-max/ghaction-github-pages@df5cc2bfa78282ded844b354faee141f06b41865
+        uses: crazy-max/ghaction-github-pages@80cf0dddcbee30a0e5f9da6af0402c3aef8d1856
         with:
           target_branch: profile-3d
           build_dir: profile-3d-contrib
