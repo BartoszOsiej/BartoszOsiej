@@ -28,7 +28,7 @@
 
 > [!IMPORTANT]
 > **Founder & CEO of [Hartwell Labs](https://github.com/Hartwell-Labs)** — independent engineering lab: eBPF security systems, programming languages and tools, all open source (MIT).
-> **19 y/o · Poland · open to first paid role** — remote/hybrid, junior systems/backend. My article on eBPF ransomware detection is **accepted on LinuxSecurity** (publication Sep 22–26) — technical writing samples on request. Author of [*The Stitcher Trilogy*](https://bartoszosiej.github.io/thethreadcalls/) (crime horror).
+> **19 y/o · Poland.** My article on eBPF ransomware detection is **accepted on LinuxSecurity** (publication Sep 22–26) — technical writing samples on request. Author of [*The Stitcher Trilogy*](https://bartoszosiej.github.io/thethreadcalls/) (crime horror).
 > **Now (Oct 2026):** [TrustNode](https://github.com/BartoszOsiej/trustnode) — a Solana-like validator built from scratch in Rust (PoH clock, Tower BFT, Sealevel parallel execution, Turbine erasure coding, CRDS gossip); [Externum on DevHunt](https://devhunt.org/tool/externum); new: [Talus Field Guide](https://hartwell-labs.pl/talus-process-monitor/field-guide.html) — deployment & tuning playbook.
 > Everything below is *deployed infrastructure*, not tutorials: **25 original repositories** here (+13 under the [Hartwell Labs org](https://github.com/Hartwell-Labs)) — every active one with CI/CD, releases with binaries, Docker images and published packages. 3 PRs open upstream in aya-rs/book.
 
@@ -429,7 +429,7 @@ third-party renderers: every pixel comes from my own pipeline.*
 2026 Q1 ──► Rust deep dive: voxel engine, eBPF kernel probes, compiler from scratch
 2026 Q2 ──► production CI/CD: Actions → GHCR → crates.io / PyPI / npm, 14 packages live
 2026 Q3 ──► ecosystem upgrade: aya 0.14, ureq 3, ml-kem 0.3, dashmap 6, RISC-V bare-metal (Fortis)
-2026 Q4 ──► upstream PRs to aya-rs merged, first paid role 🎯
+2026 Q4 ──► upstream PRs to aya-rs/book merged, ecosystem releases 🎯
 ```
 
 ---
@@ -561,7 +561,7 @@ GitHub strips `<script>`, blocks `<iframe>`, and renders none of this natively. 
   <img alt="Ecosystem views" src="https://raw.githubusercontent.com/BartoszOsiej/BartoszOsiej/stats/svg/views-light.svg">
 </picture>
 
-*Open to work — [`mmc29213@gmail.com`](mailto:mmc29213@gmail.com)*
+*Contact — [`mmc29213@gmail.com`](mailto:mmc29213@gmail.com)*
 
 **PRODUCTS** — [Talus Enterprise Pack · $50](https://buy.polar.sh/polar_cl_E577BTilme4dnUFsfbG0aE4qo7QILaugmEjsA0oajKK) (eBPF ransomware EDR: deployment guide + support) · [Externum Pro Pack · $29](https://buy.polar.sh/polar_cl_qR2GOfEhXRqlTlPICwyo8XVqKkXjv4mj15cq926Dh1F) (production guide for the language) · [Support Session · $150](https://polar.sh/checkout/polar_c_rGI15C7IzCs54qElT4NJ5aLj7o3p7Uxdj4P4T1OtUsU) (60-min deploy call + written config) — code always MIT & free
 
