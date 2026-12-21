@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-21 05:49 UTC",
+ "updated": "2026-12-21 15:39 UTC",
  "totals": {
-  "npm": 213,
-  "pypi": 170,
+  "npm": 215,
+  "pypi": 201,
   "crates": 32,
   "gh": 0
  },
