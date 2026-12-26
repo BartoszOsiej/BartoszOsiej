@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-26 06:05 UTC",
+ "updated": "2026-12-26 13:19 UTC",
  "totals": {
   "npm": 228,
   "pypi": 235,
-  "crates": 17,
+  "crates": 18,
   "gh": 0
  },
- "crates_all_time": 170,
+ "crates_all_time": 171,
  "packages": {
   "npm": [
    "aurora-os",
